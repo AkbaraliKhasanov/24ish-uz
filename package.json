@@ -1,0 +1,12 @@
+{
+  "name": "24ish-uz",
+  "version": "1.0.0",
+  "description": "24ish.uz domain sales page",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 3000"
+  },
+  "keywords": ["domain", "sales"],
+  "author": "Akbarali Khasanov",
+  "license": "MIT"
+}
